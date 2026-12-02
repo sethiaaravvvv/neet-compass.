@@ -1,0 +1,9 @@
+{
+  "name": "NEET Compass 2027",
+  "short_name": "NEET Compass",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "description": "NEET 2027 syllabus and test preparation tracker"
+}
